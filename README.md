@@ -1,6 +1,6 @@
 ## 🚀 Live Demo
 
-https://YOUR_USERNAME.github.io/dice-game/
+https://JustSomeGuy7070.github.io/dice-game/
 
 # 🎲 Dice Game
 
